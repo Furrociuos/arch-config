@@ -8,3 +8,6 @@ packages:
 
   # LANGUAGEs
   - python
+
+  # UTILITIES
+  - github-cli

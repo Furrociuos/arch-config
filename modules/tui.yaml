@@ -4,5 +4,5 @@ packages:
   - yazi
   - bluetui
   - wiremix
-  - wlctl
+  - wlctl-bin
   - btop
