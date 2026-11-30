@@ -1,0 +1,22 @@
+description: Gaming stuff
+
+packages:
+  # LAUNCHERS
+  - steam
+  - faugus-launcher
+  - prismlauncher
+  - nexus-launcher
+  
+  # EMULATORS
+  - dolphin-emu
+  - eden-nightly-bin
+  - flatpak:io.github.shiiion.primehack
+
+  # UTILITIES
+  - gamemode
+  - mangohud
+  - protonplus
+  - gamepad-osk-bin
+  - antimicrox
+  - gpu-screen-recorder
+  - ludusavi-bin

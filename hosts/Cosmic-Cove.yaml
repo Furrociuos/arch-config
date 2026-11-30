@@ -16,7 +16,10 @@ enabled_modules:
   - desktop
   - utility
   - media
-  - cli
+  - shell
+  - productivity
+  - fonts
+  - communication
 
 # Module processing mode
 # parallel: Collect and install all modules at once (faster, default)

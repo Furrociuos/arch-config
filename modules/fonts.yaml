@@ -1,0 +1,7 @@
+description: Font stuff
+
+packages:
+  - ttf-jetbrains-mono-nerd
+  - ttf-fira-sans
+  - otf-fira-sans
+  - ttf-material-symbols-variable

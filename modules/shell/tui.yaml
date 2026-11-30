@@ -1,0 +1,8 @@
+description: TUI stuff
+
+packages:
+  - yazi
+  - bluetui
+  - wiremix
+  - wlctl-bin
+  - btop

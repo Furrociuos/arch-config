@@ -22,7 +22,7 @@ bind({ Mod, "Return" }, hl.dsp.exec_cmd(Terminal))
 bind({ Mod, "E" }, hl.dsp.exec_cmd(FileManager))
 bind({ Mod, "B" }, hl.dsp.exec_cmd(Browser))
 bind({ Mod, "C" }, hl.dsp.exec_cmd(Discord))
-bind({ Mod, "Grave" }, hl.dsp.exec_cmd("~/.local/bin/Heronite-x86_64.AppImage"))
+bind({ Mod, "Grave" }, hl.dsp.exec_cmd("~/Applications/Heronite-x86_64.AppImage"))
 
 -- Shell
 bind({ Mod, "V" }, hl.dsp.exec_cmd("dms ipc call clipboard toggle"))
@@ -152,7 +152,7 @@ bind({ Mod, "ALT", "R" }, function()
 end)
 
 -- Controller
-bind({ "Super_R", "Print" }, hl.dsp.exec_cmd("~/.local/bin/Heronite-x86_64.AppImage --console"), { long_press = true, inclusive = true, list = { "2.4g-xbox-360-for-windows-keyboard" } })
+bind({ "Super_R", "Print" }, hl.dsp.exec_cmd("~/Applications/Heronite-x86_64.AppImage --console"), { long_press = true, inclusive = true, list = { "2.4g-xbox-360-for-windows-keyboard" } })
 bind({ "Super_R", "Print" }, function ()
   if hl.get_active_workspace() ~= nil and hl.get_active_workspace().name == "console" then
     hl.exec_cmd("gamepad-osk --toggle")

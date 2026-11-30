@@ -1,5 +1,6 @@
 description: Media stuff
 
 packages:
-  - mpv
+  - nuvio-desktop-bin
   - flatpak:rocks.shy.VacuumTube
+  - flatpak:com.stremio.Stremio

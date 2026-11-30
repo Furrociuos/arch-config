@@ -1,0 +1,8 @@
+description: Shell module
+
+package_files:
+  - tui.yaml
+  - cli.yaml
+
+hook_behavior: ask
+dotfiles_sync: true

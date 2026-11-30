@@ -1,0 +1,7 @@
+description: Productivity stuff
+
+packages:
+  - libreoffice-fresh
+  - ffmpeg
+  - kdenlive
+  - audacity

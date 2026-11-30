@@ -1,27 +1,10 @@
-description: Hyprland window manager
+description: Desktop Module
 
 package_files:
   - packages.yaml
+  - theme.yaml
 
 hook_behavior: ask
 dotfiles_sync: true
 
-theming:
-  scope: user
-  theme: adw-gtk3-dark
-  icons: papirus
-  dark_or_light: dark
-
-  cursor:
-    theme: Bibata-Modern-Classic
-    size: 24
-
-  gtk:
-    decorations: false
-    primary_button: "menu"
-    enable_animations: true
-
-  qt:
-    backend: qt5ct
-    icon_theme: papirus
 

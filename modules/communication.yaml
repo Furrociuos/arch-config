@@ -1,0 +1,5 @@
+description: Communication stuff
+
+packages:
+  - vesktop-bin
+  - ferdium-nightly-bin

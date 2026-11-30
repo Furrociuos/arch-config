@@ -1,0 +1,17 @@
+description: Utility stuff
+
+packages:
+  - hyprshot
+  - libnotify
+  - localsend
+  - motrix-bin
+  - aria2
+  - playerctl
+  - wl-clipboard
+  - mission-center
+  - evtest
+  - yt-dlp
+  - libinput-tools
+  - udiskie
+  - mpv
+  - obs-studio

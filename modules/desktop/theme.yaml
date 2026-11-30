@@ -1,0 +1,25 @@
+description: Theme
+
+packages:
+  - papirus-icon-theme
+  - bibata-cursor-theme
+
+theming:
+  scope: user
+  theme: adw-gtk3-dark
+  icons: papirus
+  dark_or_light: dark
+
+  cursor:
+    theme: Bibata-Modern-Classic
+    size: 24
+
+  gtk:
+    decorations: false
+    primary_button: "menu"
+    enable_animations: true
+
+  qt:
+    backend: auto
+    icon_theme: papirus
+

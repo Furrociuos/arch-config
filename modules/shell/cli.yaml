@@ -1,0 +1,5 @@
+description: CLI stuff
+
+packages:
+  - fastfetch
+  - fish

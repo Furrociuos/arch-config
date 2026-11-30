@@ -48,3 +48,9 @@ hl.layer_rule({
   match = { namespace = "overlay-notice" },
   animation = "fade"
 })
+
+hl.layer_rule({
+  match = { namespace = "gamepad-osk" },
+  animation = "slide",
+  blur = false
+})

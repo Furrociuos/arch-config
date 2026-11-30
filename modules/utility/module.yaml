@@ -1,0 +1,8 @@
+description: Utility Module
+
+package_files:
+  - packages.yaml
+
+hook_behavior: ask
+dotfiles_sync: true
+

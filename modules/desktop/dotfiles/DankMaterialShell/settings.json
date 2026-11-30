@@ -220,7 +220,7 @@
   ],
   "osdAlwaysShowValue": true,
   "osdPowerProfileEnabled": true,
-  "powerMenuGridLayout": true,
+  "powerMenuGridLayout": false,
   "barConfigs": [
     {
       "id": "default",
@@ -916,5 +916,18 @@
   "floatingWindowTitleBars": false,
   "displayShowDisconnected": true,
   "fixedRadius": 0,
-  "radiusMode": "scale"
+  "radiusMode": "scale",
+  "powerMenuBootEntries": [
+    {
+      "id": "0001",
+      "label": "CachyOS EAC"
+    }
+  ],
+  "powerMenuActions": [
+    "reboot",
+    "logout",
+    "poweroff",
+    "lock",
+    "suspend"
+  ]
 }

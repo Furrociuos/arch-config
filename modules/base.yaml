@@ -9,7 +9,9 @@ packages:
   - base-devel
 
   # dcli dependencies
-  - paru         # AUR helper (required for AUR package management)
-  - fzf          # Fuzzy finder (required for dcli search/module/backup TUI)
-
+  - paru    
+  - fzf     
   - flatpak
+
+  # other system stuff
+  - gnome-keyring
