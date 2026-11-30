@@ -86,6 +86,15 @@ bind({ Mod, "SHIFT", "J" }, hl.dsp.window.move({ direction = "down" }))
 bind({ Mod, "SHIFT", "K" }, hl.dsp.window.move({ direction = "up" }))
 bind({ Mod, "SHIFT", "L" }, hl.dsp.window.move({ direction = "right" }))
 
+bind({ Mod, "CONTROL", "L" }, layout_bind({
+  scrolling = hl.dsp.layout("swapcol r"),
+}))
+
+bind({ Mod, "CONTROL", "H" }, layout_bind({
+  scrolling = hl.dsp.layout("swapcol l"),
+}))
+
+
 -- Workspace
 bind({ Mod, "mouse_up" }, hl.dsp.focus({ workspace = "m-1" }))
 bind({ Mod, "mouse_down" }, hl.dsp.focus({ workspace = "m+1" }))

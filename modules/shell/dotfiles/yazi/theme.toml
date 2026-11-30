@@ -8,19 +8,19 @@ find_keyword  = { fg = "#f97386", bold = true, italic = true, underline = true }
 find_position = { fg = "#f97386", bold = true, italic = true }
 
 # Marker
-marker_copied   = { fg = "#c769ff", bg = "#c769ff" }
-marker_cut      = { fg = "#edcfff", bg = "#edcfff" }
+marker_copied   = { fg = "#c96df4", bg = "#c96df4" }
+marker_cut      = { fg = "#ecccfb", bg = "#ecccfb" }
 marker_marked   = { fg = "#f97386", bg = "#f97386" }
-marker_selected = { fg = "#f6e1ff", bg = "#f6e1ff" }
+marker_selected = { fg = "#f6ddff", bg = "#f6ddff" }
 
 # Count
-count_copied   = { fg = "#473156", bg = "#edcfff" }
-count_cut      = { fg = "#473156", bg = "#edcfff" }
-count_selected = { fg = "#353f61", bg = "#f6e1ff" }
+count_copied   = { fg = "#462f54", bg = "#ecccfb" }
+count_cut      = { fg = "#462f54", bg = "#ecccfb" }
+count_selected = { fg = "#373e61", bg = "#f6ddff" }
 
 # Border
 border_symbol = "│"
-border_style  = { fg = "#bcc5ee" }
+border_style  = { fg = "#bdc4ee" }
 
 # : ]]]
 
@@ -36,7 +36,7 @@ padding = { open = "█", close = "█" }
 # : Tabs [[[
 
 [tabs]
-active    = { fg = "#bcc5ee", bold = true, bg = "#0d0e12" }
+active    = { fg = "#bdc4ee", bold = true, bg = "#0d0e12" }
 inactive  = { fg = "#c2c5dd", bg = "#0d0e12" }
 sep_inner = { open = "[", close = "]" }
 
@@ -47,15 +47,15 @@ sep_inner = { open = "[", close = "]" }
 
 [mode]
 # Mode
-normal_main = { bg = "#bcc5ee", fg = "#353f61", bold = true }
+normal_main = { bg = "#bdc4ee", fg = "#373e61", bold = true }
 normal_alt  = { bg = "#24252e", fg = "#aaaab5" }
 
 # Select mode
-select_main = { bg = "#c2c5dd", fg = "#3b3f52", bold = true }
+select_main = { bg = "#c2c5dd", fg = "#3c3f52", bold = true }
 select_alt  = { bg = "#24252e", fg = "#aaaab5" }
 
 # Unset mode
-unset_main = { bg = "#f6e1ff", fg = "#634c73", bold = true }
+unset_main = { bg = "#f6ddff", fg = "#634a71", bold = true }
 unset_alt  = { bg = "#24252e", fg = "#aaaab5" }
 
 # : ]]]
@@ -69,14 +69,14 @@ sep_right = { open = "🭁", close = "🭠" }
 
 # Permissions
 perm_type  = { fg = "#6068a6" }
-perm_write = { fg = "#c848ff" }
+perm_write = { fg = "#ce44ff" }
 perm_read  = { fg = "#ca0924" }
-perm_exec  = { fg = "#b436ff" }
-perm_sep   = { fg = "#3d5be5" }
+perm_exec  = { fg = "#b73ef0" }
+perm_sep   = { fg = "#3853f7" }
 
 # Progress
 progress_label  = { bold = true }
-progress_normal = { fg = "#bcc5ee", bg = "#2a2c34" }
+progress_normal = { fg = "#bdc4ee", bg = "#2a2c34" }
 progress_error  = { fg = "#f97386", bg = "#2a2c34" }
 
 # : ]]]
@@ -87,8 +87,8 @@ progress_error  = { fg = "#f97386", bg = "#2a2c34" }
 [which]
 cols = 3
 mask = { bg = "#2a2c34" }
-cand = { fg = "#bcc5ee" }
-rest = { fg = "#353f61" }
+cand = { fg = "#bdc4ee" }
+rest = { fg = "#373e61" }
 desc = { fg = "#e5e4f0" }
 separator = " ▶ "
 separator_style = { fg = "#e5e4f0" }
@@ -99,8 +99,8 @@ separator_style = { fg = "#e5e4f0" }
 # : Notify [[[
 
 [notify]
-title_info  = { fg = "#f6e1ff" }
-title_warn  = { fg = "#bcc5ee" }
+title_info  = { fg = "#f6ddff" }
+title_warn  = { fg = "#bdc4ee" }
 title_error = { fg = "#f97386" }
 
 # : ]]]
@@ -109,8 +109,8 @@ title_error = { fg = "#f97386" }
 # : Picker [[[
 
 [pick]
-border = { fg = "#bcc5ee" }
-active = { fg = "#f6e1ff", bold = true }
+border = { fg = "#bdc4ee" }
+active = { fg = "#f6ddff", bold = true }
 inactive = {}
 
 # : ]]]
@@ -119,7 +119,7 @@ inactive = {}
 # : Input [[[
 
 [input]
-border = { fg = "#bcc5ee" }
+border = { fg = "#bdc4ee" }
 value  = { fg = "#e5e4f0" }
 
 # : ]]]
@@ -128,7 +128,7 @@ value  = { fg = "#e5e4f0" }
 # : Completion [[[
 
 [cmp]
-border = { fg = "#bcc5ee", bg = "#353f61" }
+border = { fg = "#bdc4ee", bg = "#373e61" }
 
 # : ]]]
 
@@ -136,9 +136,9 @@ border = { fg = "#bcc5ee", bg = "#353f61" }
 # : Tasks [[[
 
 [tasks]
-border  = { fg = "#bcc5ee" }
+border  = { fg = "#bdc4ee" }
 title   = {}
-hovered = { fg = "#edcfff", underline = true }
+hovered = { fg = "#ecccfb", underline = true }
 
 # : ]]]
 
@@ -148,7 +148,7 @@ hovered = { fg = "#edcfff", underline = true }
 [help]
 on     = { fg = "#e5e4f0" }
 run    = { fg = "#e5e4f0" }
-footer = { fg = "#3b3f52", bg = "#c2c5dd" }
+footer = { fg = "#3c3f52", bg = "#c2c5dd" }
 
 # : ]]]
 
@@ -174,7 +174,7 @@ rules = [
 
     # Fallback
     { url = "*", fg = "#e5e4f0" },
-    { url = "*/", fg = "#bcc5ee" },
+    { url = "*/", fg = "#bdc4ee" },
 ]
 
 # : ]]]

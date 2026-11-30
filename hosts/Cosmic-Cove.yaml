@@ -11,6 +11,8 @@ description: Laptop
 
 # Enabled modules
 enabled_modules: 
+  - base
+  - system
   - gaming
   - programming
   - desktop

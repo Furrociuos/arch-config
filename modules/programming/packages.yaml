@@ -8,6 +8,7 @@ packages:
 
   # LANGUAGEs
   - python
+  - mariadb
 
   # UTILITIES
   - github-cli
