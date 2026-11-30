@@ -16,7 +16,7 @@ enabled_modules:
   - desktop
   - utility
   - media
-  - tui
+  - cli
 
 # Module processing mode
 # parallel: Collect and install all modules at once (faster, default)

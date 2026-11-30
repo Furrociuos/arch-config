@@ -6,3 +6,4 @@ packages:
   - wiremix
   - wlctl-bin
   - btop
+  - fastfetch
