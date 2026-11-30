@@ -1,0 +1,15 @@
+# Base packages installed on all systems
+# These packages are included regardless of host or modules
+
+description: Base system packages
+
+packages:
+  # Essential base system
+  - base
+  - base-devel
+
+  # dcli dependencies
+  - paru         # AUR helper (required for AUR package management)
+  - fzf          # Fuzzy finder (required for dcli search/module/backup TUI)
+
+  - flatpak

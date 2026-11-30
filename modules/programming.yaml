@@ -1,0 +1,10 @@
+description: Programming stuff
+
+packages:
+  # IDEs
+  - neovim
+  - intellij-idea-oss
+  - android-studio
+
+  # LANGUAGEs
+  - python

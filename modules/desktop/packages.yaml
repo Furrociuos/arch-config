@@ -1,0 +1,16 @@
+description: Desktop stuff
+
+packages:
+  - hyprland
+
+  - dux-shell
+  - dux-files-bin
+  - matugen
+  - kdeconnect
+
+  - qt6ct-kde
+
+  - xdg-desktop-portal-hyprland
+  - xdg-desktop-portal-gtk
+  - xdg-desktop-portal-wlr
+  - hypr-kdeconnect-fix-git

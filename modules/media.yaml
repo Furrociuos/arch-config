@@ -1,0 +1,5 @@
+description: Media stuff
+
+packages:
+  - mpv
+  - flatpak:rocks.shy.VacuumTube

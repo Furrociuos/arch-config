@@ -1,0 +1,7 @@
+surface = "rgb(121318)"
+inverse_surface = "rgb(121318)"
+primary = "rgb(b6c4ff)"
+secondary = "rgb(c2c5dd)"
+tertiary = "rgb(e3bada)"
+outline = "rgb(90909a)"
+error = "rgb(ffb4ab)"
