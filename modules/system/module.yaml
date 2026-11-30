@@ -1,0 +1,7 @@
+description: System Config Module
+
+package_files:
+  - packages.yaml
+
+post_install_hook: install-etc.sh
+post_hook_behavior: always

@@ -1,0 +1,9 @@
+#
+# This file is parsed by pam_env module
+#
+# Syntax: simple "KEY=VAL" pairs on separate lines
+#
+
+__GL_SHADER_DISK_CACHE_SIZE=10000000000
+__GL_SHADER_DISK_CACHE_SKIP_CLEANUP=1
+MESA_SHADER_CACHE_MAX_SIZE=10G

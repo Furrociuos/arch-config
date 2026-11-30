@@ -1,0 +1,9 @@
+description: System stuff
+
+packages:
+  - "bootvine"
+
+services:
+  scope: system
+  enabled:
+    - bootvine
