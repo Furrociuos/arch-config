@@ -37,6 +37,8 @@ hl.curve("spring", {
 	dampening = 15,
 })
 
+hl.animation({ leaf = "fadeSwitch", enabled = false })
+
 -- animation_beziers
 animation_bezier("windows", true, 4, "easeOutQuint", "")
 animation_bezier("windowsIn", true, 4, "easeOutQuint", "popin 80%")

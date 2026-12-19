@@ -589,7 +589,7 @@
         "showDigitalSeconds": false,
         "showAnalogNumbers": false,
         "showAnalogSeconds": true,
-        "autoPosition": true,
+        "autoPosition": false,
         "colorMode": "default",
         "customColor": "#ffffff"
       }
@@ -805,7 +805,7 @@
         "showDigitalSeconds": false,
         "showAnalogNumbers": false,
         "showAnalogSeconds": true,
-        "autoPosition": true,
+        "autoPosition": false,
         "colorMode": "default",
         "customColor": "#ffffff"
       }
@@ -917,17 +917,18 @@
   "displayShowDisconnected": true,
   "fixedRadius": 0,
   "radiusMode": "scale",
-  "powerMenuBootEntries": [
-    {
-      "id": "0001",
-      "label": "CachyOS EAC"
-    }
-  ],
+  "powerMenuBootEntries": [],
   "powerMenuActions": [
     "reboot",
     "logout",
     "poweroff",
     "lock",
     "suspend"
-  ]
+  ],
+  "popupTransparency": 0.85,
+  "hyprlandBlurVariant": "kawase",
+  "blurBorderEnabled": true,
+  "blurEnabled": true,
+  "blurBorderSeeded": true,
+  "blurStrength": 42
 }

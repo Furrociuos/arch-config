@@ -3,6 +3,7 @@ description: Theme
 packages:
   - papirus-icon-theme
   - bibata-cursor-theme
+  - adw-gtk-theme
 
 theming:
   scope: user

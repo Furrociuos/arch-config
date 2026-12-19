@@ -1,6 +1,6 @@
 Terminal = "kitty"
-FileManager = "dfiles ipc ui.open path=/home/furrociuos/ newWindow=true"
-Browser = "zen-beta"
+FileManager = "luciole"
+Browser = "zen-browser"
 Discord = "vesktop"
 Screenshots = "$HOME/Pictures/Screenshots"
 
@@ -12,12 +12,14 @@ function bind(keys, action, opts)
 	hl.bind(table.concat(keys, " + "), action, opts)
 end
 
+local smw = require("plugins.split-monitor-workspaces")
+
 function focus_or_workspace(dir, ws)
     return function()
         local before = hl.get_active_window()
 
         if not before then
-            hl.dispatch(hl.dsp.focus({ workspace = ws }))
+            hl.dispatch(smw.cycle_workspaces(ws))
             return
         end
 
@@ -25,7 +27,7 @@ function focus_or_workspace(dir, ws)
 
         local after = hl.get_active_window()
         if not after or after.address == before.address then
-            hl.dispatch(hl.dsp.focus({ workspace = ws }))
+            hl.dispatch(smw.cycle_workspaces(ws))
         end
     end
 end
@@ -45,4 +47,37 @@ function layout_bind(bind_table)
             hl.dispatch(bind_table[layout])
         end
     end
+end
+
+function maximize()
+  return function()
+    local w = hl.get_active_window()
+    if not w then
+        return
+    end
+
+    local mon = hl.get_active_monitor()
+    local ratio = w.size.x / mon.width
+
+    if ratio < 0.97 then
+        hl.dispatch(hl.dsp.layout("colresize 1"))
+    else
+        hl.dispatch(hl.dsp.layout("colresize 0.5"))
+    end
+  end
+end
+
+local toggled = false
+
+function toggle_laptop()
+  if toggled then
+    hl.dispatch(hl.dsp.reload_config())
+  end
+
+    hl.monitor({
+      output = "eDP-1",
+      disabled = true,
+    })
+
+  toggled = true
 end

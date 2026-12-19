@@ -1,6 +1,4 @@
 description: Media stuff
 
 packages:
-  - nuvio-desktop-bin
   - flatpak:rocks.shy.VacuumTube
-  - flatpak:com.stremio.Stremio

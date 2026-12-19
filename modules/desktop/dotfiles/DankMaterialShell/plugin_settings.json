@@ -3,9 +3,10 @@
     "enabled": true,
     "catYOffset": 4,
     "catSizePercent": 115,
-    "catColorMode": "classic",
+    "catColorMode": "primary",
     "soundEnabled": false,
-    "showMetrics": false
+    "showMetrics": false,
+    "catSkin": "classic"
   },
   "dankBatteryAlerts": {
     "enabled": true

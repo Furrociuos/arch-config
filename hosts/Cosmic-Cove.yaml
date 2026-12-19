@@ -22,6 +22,7 @@ enabled_modules:
   - productivity
   - fonts
   - communication
+  - browsers
 
 # Module processing mode
 # parallel: Collect and install all modules at once (faster, default)
@@ -33,6 +34,14 @@ packages: []
 
 # Exclude packages from base or modules
 exclude: []
+
+default_apps:
+  scope: user
+  browser: zen
+  text_editor: nvim
+  file_manager: dev.duxlabs.files
+  terminal: kitty
+  video_player: mpv
 
 # Configuration backup settings
 config_backups:

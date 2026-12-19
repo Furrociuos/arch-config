@@ -15,3 +15,14 @@ packages:
   - udiskie
   - mpv
   - obs-studio
+  - fluxcast
+  - dhcpcd
+  - cage
+  - 7zip
+  - wev
+  - android-tools
+  - scrcpy
+  - simple-scan
+  - tailscale
+  - rclone
+  - ddcutil

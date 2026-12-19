@@ -3,4 +3,5 @@ vt = 1
 
 [default_session]
 command = "start-hyprland -- --config /etc/greetd/hyprland-greeter-config.lua &> /dev/null"
+#command = "umbriel -c /etc/greetd/umbriel-greeter-config.toml &> /dev/null"
 user = "greeter"

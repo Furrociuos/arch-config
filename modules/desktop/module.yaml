@@ -4,7 +4,7 @@ package_files:
   - packages.yaml
   - theme.yaml
 
-post_install_hook: scripts/setup-kdeconnect-firewall.sh
+post_install_hook: run-hooks.sh
 
 hook_behavior: once
 dotfiles_sync: true

@@ -17,6 +17,7 @@ packages:
   - mangohud
   - protonplus
   - gamepad-osk-bin
+  - sc-controller
   - antimicrox
   - gpu-screen-recorder
   - ludusavi-bin

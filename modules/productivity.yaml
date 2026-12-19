@@ -1,7 +1,7 @@
 description: Productivity stuff
 
 packages:
-  - libreoffice-fresh
+  - euro-office-bin
   - ffmpeg
   - kdenlive
   - audacity

@@ -1,11 +1,13 @@
 description: Desktop stuff
 
 packages:
-  - hyprland
+  - hyprland-git
+  - hyprpm-git
+  - sysc-greet-hyprland
 
-  - dux-shell
-  - dux-files-bin
-  - matugen
+  - noctalia
+  - luciole
+
   - kdeconnect
   - kitty
 

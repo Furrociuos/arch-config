@@ -3,10 +3,11 @@ require("config.global")
 -- Workspace Rules
 
 hl.workspace_rule({
-  workspace = "name:console",
+  workspace = "name:",
   monitor = "HDMI-A-2",
   gaps_out = 0,
   gaps_in = 0,
+  layout_opts = { direction = "down" }
 })
 
 hl.workspace_rule({
@@ -34,11 +35,12 @@ hl.workspace_rule({
   gaps_out = 50,
 })
 
--- Scratchpads
+-- Auto Launch
 local workspace_programs = {
     ["special:discord"]  = { "vesktop" },
     ["special:download"] = { "motrix" },
     ["special:ferdium"] = { "ferdium" },
+    [""] = { "NO_CLEANUP=1 APPIMAGE_EXTRACT_AND_RUN=1 ~/Applications/Heronite-x86_64.AppImage --console" }
 }
 
 hl.on("workspace.created", function(ws)
@@ -79,7 +81,7 @@ hl.window_rule({
 
 hl.window_rule({
   name = "gaming workspace",
-  match = { workspace = "name:gaming" },
-  scrolling_width = 1
+  match = { workspace = "name:console" },
+  rounding = 0,
 })
 

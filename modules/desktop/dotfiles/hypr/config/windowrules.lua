@@ -12,11 +12,14 @@ rule({ match = { class = "org.kde.kdeconnect.daemon" }, float = true })
 rule({ match = { class = "Motrix" }, workspace = "special:download silent" })
 rule({ match = { title = "Authentication Required" }, float = true })
 rule({ match = { class = "hyprland-share-picker" }, float = true})
-rule({ match = { title = "Open.*", class = "dev.duxlabs.files" }, float = true})
+rule({ match = { class = "dev.noctalia.luciole-chooser" }, float = true})
 rule({ match = { class = "steam", title = "^notificationtoasts_.+_desktop" }, rounding = 0 })
 rule({ match = { class = "steam", title = "Launching..." }, workspace = "special:idk silent" })
 rule({ match = { title = "Welcome.*", class = "jetbrains-studio" }, float = true})
-rule({ match = { class = "app.heronite.Heronite" }, workspace = "name:console", focus_on_activate = true })
+rule({ match = { class = "app.heronite.Heronite" }, focus_on_activate = true })
+rule({ match = { title = "^(.*ortnite)$" }, tile = false })
+rule({ match = { class = "resolve", float = true }, stay_focused = true })
+rule({ match = { class = "switch-frame-tap-viewer" }, fullscreen = true })
 
 rule({
 	match = { class = ".*" },
@@ -72,8 +75,17 @@ rule({
 rule({
 	name = "proton wayland",
 	match = { xdg_tag = "proton-game" },
-	tag = "+game",
   tile = true,
+	tag = "+game",
+})
+
+rule({
+  name = "float proton wayland",
+  match = {
+    xdg_tag = "proton-game",
+    class = "^(.*eac.*)$",
+  },
+  float = true,
 })
 
 rule({
@@ -89,10 +101,9 @@ rule({
 
 	monitor = "HDMI-A-2",
 
-  workspace = "name:console",
 	sync_fullscreen = true,
 	content = "game",
 	immediate = true,
-	allows_input = true,
   focus_on_activate = true,
+  stay_focused = true,
 })

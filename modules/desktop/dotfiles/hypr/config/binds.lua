@@ -1,5 +1,4 @@
 require("config.global")
-require("config.colors")
 
 hl.config({
 	binds = {
@@ -22,24 +21,25 @@ bind({ Mod, "Return" }, hl.dsp.exec_cmd(Terminal))
 bind({ Mod, "E" }, hl.dsp.exec_cmd(FileManager))
 bind({ Mod, "B" }, hl.dsp.exec_cmd(Browser))
 bind({ Mod, "C" }, hl.dsp.exec_cmd(Discord))
-bind({ Mod, "Grave" }, hl.dsp.exec_cmd("~/Applications/Heronite-x86_64.AppImage"))
+bind({ "XF86Launch1" }, hl.dsp.exec_cmd("NO_CLEANUP=1 ~/Applications/Heronite-x86_64.AppImage --appimage-extract-and-run"))
 
 -- Shell
-bind({ Mod, "V" }, hl.dsp.exec_cmd("dms ipc call clipboard toggle"))
-bind({ Mod, "Space" }, hl.dsp.exec_cmd("dms ipc call spotlight-bar toggle"))
-bind({ Mod, "SHIFT", "P" }, hl.dsp.exec_cmd("dms ipc call powermenu toggle"))
-
--- Dmenu
-bind({ Mod, "Q" }, hl.dsp.exec_cmd("~/home-manager-config/dotfiles/scripts/quickmenu.sh"))
+bind({ Mod, "V" }, hl.dsp.exec_cmd("noctalia msg panel-toggle clipboard || dms ipc call clipboard toggle"))
+bind({ Mod, "Space" }, hl.dsp.exec_cmd("noctalia msg panel-toggle launcher || dms ipc call spotlight-bar toggle"))
+bind({ Mod, "SHIFT", "P" }, hl.dsp.exec_cmd("noctalia msg panel-toggle session || dms ipc call powermenu toggle"))
 
 -- Window
 bind({ Mod, "W" }, hl.dsp.window.close())
-bind({ Mod, "F" }, hl.dsp.window.float({ "toggle" }))
+bind({ Mod, "T" }, hl.dsp.window.float({ "toggle" }))
 bind({ Mod, "SHIFT", "F" }, hl.dsp.window.fullscreen({ "fullscreen", "toggle" }))
 
 bind({ Mod, "mouse:272" }, hl.dsp.window.drag(), { mouse = true })
 bind({ Mod, "mouse:273" }, hl.dsp.window.resize(), { mouse = true })
 bind({ Mod, "Control_L" }, hl.dsp.window.resize(), { mouse = true })
+
+bind({Mod, "F"}, layout_bind({
+  scrolling = maximize()
+}))
 
 bind({ Mod, "Shift", "mouse_up"}, layout_bind({
   scrolling = hl.dsp.layout("focus l")
@@ -70,14 +70,14 @@ bind({ Mod, "H" }, layout_bind({
 }))
 
 bind({ Mod, "K" }, layout_bind({
-  scrolling = focus_or_workspace("up", "m-1"),
-  dwindle = focus_or_workspace("up", "m-1"),
+  scrolling = focus_or_workspace("up", "-1"),
+  dwindle = focus_or_workspace("up", "-1"),
   monocle = hl.dsp.focus({ workspace = "m-1" })
 }))
 
 bind({ Mod, "J" }, layout_bind({
-  scrolling = focus_or_workspace("down", "m+1"),
-  dwindle = focus_or_workspace("down", "m+1"),
+  scrolling = focus_or_workspace("down", "+1"),
+  dwindle = focus_or_workspace("down", "+1"),
   monocle = hl.dsp.focus({ workspace = "m+1" })
 }))
 
@@ -131,9 +131,9 @@ bind({ Mod, "Z" }, hl.dsp.workspace.toggle_special("ferdium"))
 bind({ Mod, "D" }, hl.dsp.workspace.toggle_special("download"))
 
 -- Screenshot
-bind({ "Print" }, hl.dsp.exec_cmd("hyprshot -m region -o " .. Screenshots))
-bind({ Mod, "Print" }, hl.dsp.exec_cmd("hyprshot -m window -m active -o " .. Screenshots ), { device = { inclusive = false, list = { "2.4g-xbox-360-for-windows-keyboard" }}})
-bind({ "CONTROL", "Print" }, hl.dsp.exec_cmd("hyprshot -m output -m active -o " .. Screenshots))
+bind({ "Print" }, hl.dsp.exec_cmd("noctalia msg screenshot-region || hyprshot -m region -o " .. Screenshots))
+bind({ Mod, "Print" }, hl.dsp.exec_cmd("noctalia msg screenshot-window || hyprshot -m window -m active -o " .. Screenshots ), { device = { inclusive = false, list = { "2.4g-xbox-360-for-windows-keyboard" }}})
+bind({ "CONTROL", "Print" }, hl.dsp.exec_cmd("noctalia msg screenshot-fullscreen || hyprshot -m output -m active -o " .. Screenshots))
 
 -- Media
 bind({ Mod, "P" }, hl.dsp.exec_cmd("playerctl play-pause"))
@@ -145,14 +145,14 @@ bind({ "ALT", "Tab" }, hl.dsp.focus({ monitor = "+1" }))
 bind({ "ALT", "SHIFT", "Tab" }, hl.dsp.window.move({ monitor = "+1" }))
 
 -- Volume
-bind({ Mod, "F3" }, hl.dsp.exec_cmd("dms ipc call audio increment 5"), { repeating = true, locked = true })
-bind({ Mod, "F2" }, hl.dsp.exec_cmd("dms ipc call audio decrement 5"), { repeating = true, locked = true })
-bind({ Mod, "F1" }, hl.dsp.exec_cmd("dms ipc call audio mute"))
-bind({ Mod, "F4" }, hl.dsp.exec_cmd("dms ipc call audio micmute"))
+bind({ Mod, "F3" }, hl.dsp.exec_cmd("noctalia msg volume-up 5 || dms ipc call audio increment 5"), { repeating = true, locked = true })
+bind({ Mod, "F2" }, hl.dsp.exec_cmd("noctalia msg volume-down 5 || dms ipc call audio decrement 5"), { repeating = true, locked = true })
+bind({ Mod, "F1" }, hl.dsp.exec_cmd("noctalia msg volume-mute || dms ipc call audio mute"))
+bind({ Mod, "F4" }, hl.dsp.exec_cmd("noctalia msg mic-mute || dms ipc call audio micmute"))
 
 -- Brightness
-bind({ Mod, "F6" }, hl.dsp.exec_cmd("dms ipc call brightness increment 1 ''"), { repeating = true, locked = true })
-bind({ Mod, "F5" }, hl.dsp.exec_cmd("dms ipc call brightness decrement 1 ''"), { repeating = true, locked = true })
+bind({ Mod, "F6" }, hl.dsp.exec_cmd("noctalia msg brightness-up 5 || dms ipc call brightness increment 1 ''"), { repeating = true, locked = true })
+bind({ Mod, "F5" }, hl.dsp.exec_cmd("noctalia msg brightness-down 5 || dms ipc call brightness decrement 1 ''"), { repeating = true, locked = true })
 
 -- Misc
 bind({ Mod, "ALT", "R" }, function()
@@ -160,11 +160,6 @@ bind({ Mod, "ALT", "R" }, function()
 	hl.dispatch(hl.dsp.exec_cmd("hyprctl reload"))
 end)
 
+
 -- Controller
-bind({ "Super_R", "Print" }, hl.dsp.exec_cmd("~/Applications/Heronite-x86_64.AppImage --console"), { long_press = true, inclusive = true, list = { "2.4g-xbox-360-for-windows-keyboard" } })
-bind({ "Super_R", "Print" }, function ()
-  if hl.get_active_workspace() ~= nil and hl.get_active_workspace().name == "console" then
-    hl.exec_cmd("gamepad-osk --toggle")
-  end
-end,
-{ inclusive = true, list = { "2.4g-xbox-360-for-windows-keyboard" } })
+bind({ "Super_R", "Print" }, hl.dsp.focus({ workspace = "name:" }), { long_press = true, inclusive = true, list = { "2.4g-xbox-360-for-windows-keyboard" } })

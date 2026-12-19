@@ -8,6 +8,7 @@ smw.setup({
 	workspace_count = workspaces,
 	monitor_priority = {  "eDP-1", "HDMI-A-2", "VIRTMON" },
 	keep_focused = true,
+  enable_wrapping = false,
 	enable_persistent_workspaces = true,
 })
 
